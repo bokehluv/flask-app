@@ -6,7 +6,7 @@ app = Flask(__name__)
 def hello():
     return 'Hello world from Flask'
 
-# route using your first name
+
 @app.route('/moises')
 def moises():
     return render_template("template.html")
